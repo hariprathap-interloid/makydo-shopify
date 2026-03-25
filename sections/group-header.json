@@ -1,0 +1,231 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "Header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "text_pwif6T": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Free shipping on orders over $200</p>",
+            "text_color": "",
+            "heading_highlight_type": "circle",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000",
+            "icon_name": "none",
+            "icon_color": "",
+            "icon_width": 20,
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "announcement-0": {
+          "type": "text",
+          "settings": {
+            "text": "<p>New customers save 10% with code WELCOME10</p>",
+            "text_color": "",
+            "heading_highlight_type": "circle",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000",
+            "icon_name": "none",
+            "icon_color": "",
+            "icon_width": 20,
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "text_pwif6T",
+        "announcement-0"
+      ],
+      "settings": {
+        "width": "wrapper--full",
+        "layout": "slider",
+        "show_top_border": false,
+        "show_bottom_border": true,
+        "padding": 10,
+        "slider_speed": 7,
+        "show_arrows": true,
+        "marquee_speed": 100,
+        "direction": "ticker-ltr",
+        "text_caps": false,
+        "type_font": "roboto_n4",
+        "text_size": 100,
+        "letter_spacing": 50,
+        "message_spacing": 25,
+        "color_scheme": "",
+        "color": "#0d0d0d",
+        "border_color": "#f1f1f1"
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "4e045e46-8d31-42ea-a347-9cc521e4e108": {
+          "type": "image",
+          "settings": {
+            "position": "1",
+            "image_second_menu": false,
+            "aspect_ratio": 0.6,
+            "wide_image": true,
+            "overlay_type": "disabled",
+            "title": "Sculpting Style",
+            "heading_size": 100,
+            "link_text": "Boots with an artistic approach",
+            "text_color": "#ffffff"
+          }
+        },
+        "image_xDBbyT": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "position": "1",
+            "image_second_menu": false,
+            "aspect_ratio": 0.6,
+            "wide_image": true,
+            "overlay_type": "disabled",
+            "title": "Get festive with new styles",
+            "heading_size": 100,
+            "link_text": "",
+            "text_color": ""
+          }
+        },
+        "21a107eb-9ebb-4c6a-aa00-08f171ec0aca": {
+          "type": "image",
+          "settings": {
+            "position": "1",
+            "image_second_menu": false,
+            "aspect_ratio": 1.2,
+            "wide_image": false,
+            "overlay_type": "disabled",
+            "title": "",
+            "heading_size": 100,
+            "link_text": "",
+            "text_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "4e045e46-8d31-42ea-a347-9cc521e4e108",
+        "image_xDBbyT",
+        "21a107eb-9ebb-4c6a-aa00-08f171ec0aca"
+      ],
+      "settings": {
+        "sticky_header": false,
+        "link_hover_effect": "dot",
+        "header_border": false,
+        "header_border_color": "",
+        "border_opacity": 50,
+        "logo_max_width": 120,
+        "main_menu_secondary": "",
+        "show_images": false,
+        "image_aspect_ratio": 1,
+        "menu_alignment": "center",
+        "header_icons_as_text": true,
+        "show_locale_selector": false,
+        "show_locale_code": true,
+        "show_country_selector": false,
+        "show_country_name": false,
+        "show_country_flag": false,
+        "highlight_item": "Sale",
+        "enable_custom_badge": true,
+        "custom_badge_text": "30% off",
+        "highlight_item_color": "#d02e2e",
+        "highlight_item_text_color": "#ffffff",
+        "header_transparent": true,
+        "header_gradient": true
+      }
+    },
+    "mobile_menu_w9zDdc": {
+      "type": "mobile-menu",
+      "blocks": {
+        "menu_RqbkTa": {
+          "type": "menu",
+          "settings": {
+            "mobile_menu_linklist": "main-menu",
+            "text_size": 125,
+            "show_images": false,
+            "image_aspect_ratio": 0.5,
+            "highlight_item": "Sale",
+            "enable_custom_badge": false,
+            "custom_badge_text": "10% OFF",
+            "highlight_item_color": "#d02e2e",
+            "highlight_item_text_color": "#ffffff",
+            "padding": true,
+            "padding_bottom": 10
+          }
+        },
+        "divider_L3mUaE": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "pin_to_bottom": true,
+            "padding_bottom": 10
+          }
+        },
+        "search_HG76Q9": {
+          "type": "search",
+          "settings": {
+            "text_size": 100,
+            "pin_to_bottom": true,
+            "padding_bottom": 10
+          }
+        },
+        "login_W6GJJC": {
+          "type": "login",
+          "settings": {
+            "text_size": 100,
+            "pin_to_bottom": true,
+            "padding_bottom": 10
+          }
+        },
+        "localization_fXaCL8": {
+          "type": "localization",
+          "settings": {
+            "show_locale_selector": true,
+            "show_locale_code": true,
+            "show_country_selector": true,
+            "show_country_name": false,
+            "show_country_flag": false,
+            "pin_to_bottom": true,
+            "padding_bottom": 10
+          }
+        }
+      },
+      "block_order": [
+        "menu_RqbkTa",
+        "divider_L3mUaE",
+        "search_HG76Q9",
+        "login_W6GJJC",
+        "localization_fXaCL8"
+      ],
+      "settings": {
+        "logo_max_width": 110
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header",
+    "mobile_menu_w9zDdc"
+  ]
+}

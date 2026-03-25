@@ -1,0 +1,432 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_page_title": true,
+        "color_scheme": "",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_overlapping_images_Q3jQcn": {
+      "type": "section-overlapping-images",
+      "settings": {
+        "text_position": "right",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 130,
+        "image_link_1": "",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "subheading": "",
+        "title": "<p>Luxury without the cost</p>",
+        "heading_size": 120,
+        "heading_highlight_type": "circle",
+        "highlight_color": "#fef8e5",
+        "highlight_text_color": "#000000",
+        "description": "<p>We firmly believe that true luxury should be determined by the exceptional craftsmanship and unparalleled quality of our products, rather than by superficial markers such as price tags or brand logos.</p>",
+        "text_size": 100,
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--small",
+        "video_text": "",
+        "video_link": "",
+        "color_scheme": "scheme-1",
+        "animation": "vertical",
+        "animation_intensity": 70,
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 30
+      }
+    },
+    "f3de2af8-ee1a-4f42-8ddf-e82b5cd47040": {
+      "type": "section-image-with-text",
+      "disabled": true,
+      "settings": {
+        "show_accordion_divider": true,
+        "increase_border_radius": false,
+        "section_height": "six-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "four-fifty-height-mobile",
+        "layout": "inline",
+        "image_location": "right",
+        "image_width": "standard",
+        "block_bg_color": "",
+        "color_scheme": "",
+        "section_width": "wrapper--full",
+        "add_gutter": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f": {
+      "type": "section-text",
+      "blocks": {
+        "template--17917808312641__4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f-16758872582efda392-0": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "template--17917808312641__4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f-16758872582efda392-1": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>We firmly believe that <em>true luxury</em> should be determined by the <em>exceptional</em> craftsmanship and <em>unparalleled quality</em> of our products, rather than by superficial markers such as price tags or brand logos.</p>",
+            "size": 150,
+            "heading_highlight_type": "underline",
+            "highlight_color": "#0d0d0d",
+            "highlight_text_color": "#0d0d0d"
+          }
+        },
+        "template--17917808312641__4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f-16758872582efda392-2": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+            "size": 100
+          }
+        },
+        "template--17917808312641__4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f-16758872582efda392-3": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "template--17917808312641__4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f-16758872582efda392-0",
+        "template--17917808312641__4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f-16758872582efda392-1",
+        "template--17917808312641__4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f-16758872582efda392-2",
+        "template--17917808312641__4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f-16758872582efda392-3"
+      ],
+      "settings": {
+        "text_position": "left",
+        "color_scheme": "",
+        "width": "wrapper",
+        "padding_top": 40,
+        "padding_bottom": 100
+      }
+    },
+    "section_image_with_text_HN74jQ": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "heading_dXmmqA": {
+          "type": "heading",
+          "settings": {
+            "title": "<p>Our Promise</p>",
+            "size": 120,
+            "text_position": "left",
+            "heading_highlight_type": "underline-hand-drawn",
+            "highlight_color": "#000000",
+            "highlight_text_color": "",
+            "spacing_bottom": 12
+          }
+        },
+        "text_Mjn9iV": {
+          "type": "text",
+          "settings": {
+            "text": "<p>With an unwavering commitment to quality craftsmanship, we design footwear that blends innovative technology, exquisite materials, and timeless aesthetics. Our promise goes beyond fashion; it's about empowering you to stride confidently through life, whether you're conquering the urban jungle or embracing the great outdoors. Discover footwear that not only fits your feet but also resonates with your unique lifestyle. Welcome to a world where each step embodies our dedication to excellence.</p>",
+            "size": 100,
+            "text_position": "left",
+            "spacing_bottom": 12
+          }
+        }
+      },
+      "block_order": [
+        "heading_dXmmqA",
+        "text_Mjn9iV"
+      ],
+      "settings": {
+        "show_accordion_divider": true,
+        "increase_border_radius": false,
+        "section_height": "five-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "four-fifty-height-mobile",
+        "layout": "inline",
+        "image_location": "right",
+        "image_width": "wide",
+        "block_bg_color": "",
+        "color_scheme": "",
+        "section_width": "wrapper--full",
+        "add_gutter": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_image_with_text_Kmdmgh": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "heading_PdPmXR": {
+          "type": "heading",
+          "settings": {
+            "title": "<p>Our Expertise</p>",
+            "size": 120,
+            "text_position": "left",
+            "heading_highlight_type": "underline-hand-drawn",
+            "highlight_color": "#000000",
+            "highlight_text_color": "",
+            "spacing_bottom": 12
+          }
+        },
+        "text_3WkpM7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>With a team of skilled artisans and designers, we blend innovation and tradition to create footwear that transcends trends and endures in quality. Our expertise doesn't just lie in creating shoes – it lies in crafting an experience that cradles your feet in unparalleled comfort while making a statement of style. Welcome to the world where our mastery transforms every step into an artful journey.</p>",
+            "size": 100,
+            "text_position": "left",
+            "spacing_bottom": 12
+          }
+        }
+      },
+      "block_order": [
+        "heading_PdPmXR",
+        "text_3WkpM7"
+      ],
+      "settings": {
+        "show_accordion_divider": true,
+        "increase_border_radius": false,
+        "section_height": "five-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "four-fifty-height-mobile",
+        "layout": "inline",
+        "image_location": "left",
+        "image_width": "wide",
+        "block_bg_color": "",
+        "color_scheme": "",
+        "section_width": "wrapper--full",
+        "add_gutter": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "3cf25647-55b1-4b25-9a0c-bb3a226ab1b7": {
+      "type": "section-columns",
+      "blocks": {
+        "template--17917808312641__3cf25647-55b1-4b25-9a0c-bb3a226ab1b7-1675887408323a3cf5-0": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "Quality & Care",
+            "heading_size": 120,
+            "text": "<p>Our products bring together the finest materials and stunning design to create something very special. We believe in quality, care, and creating unique products that everyone can enjoy. Quality should never be sacrificed.</p>",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        },
+        "template--17917808312641__3cf25647-55b1-4b25-9a0c-bb3a226ab1b7-1675887408323a3cf5-1": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "Giving Back",
+            "heading_size": 120,
+            "text": "<p>1% of all of our profits are donated to the ATC foundation to combat deforestation. We do our part by using non-harmful, compostable packaging materials. All of our ingredients are naturally sourced and biodegradable.</p>",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        },
+        "template--17917808312641__3cf25647-55b1-4b25-9a0c-bb3a226ab1b7-1675887408323a3cf5-2": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "Community Oriented",
+            "heading_size": 120,
+            "text": "<p>We partner with various organizations in our areas that support creative endeavours for underrepresented communities and arts & crafts programs for youth and children. We want to help people pursue their creativity!</p>",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--17917808312641__3cf25647-55b1-4b25-9a0c-bb3a226ab1b7-1675887408323a3cf5-0",
+        "template--17917808312641__3cf25647-55b1-4b25-9a0c-bb3a226ab1b7-1675887408323a3cf5-1",
+        "template--17917808312641__3cf25647-55b1-4b25-9a0c-bb3a226ab1b7-1675887408323a3cf5-2"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 150,
+        "layout_desktop": "carousel",
+        "align_text": "text-center",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "layout_mobile": "stacked",
+        "columns_mobile": "1",
+        "equalize_height": true,
+        "desktop_aspect_ratio": 1.2,
+        "mobile_aspect_ratio": 1,
+        "color_scheme": "",
+        "color_borders": "#000000",
+        "width": "wrapper",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "9527b84f-6647-4abc-aa02-2703f4af8fcd": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "heading_t8n3Bj": {
+          "type": "heading",
+          "settings": {
+            "title": "<p>Footwear <em>Forever</em></p>",
+            "size": 120,
+            "text_position": "left",
+            "heading_highlight_type": "underline",
+            "highlight_color": "#000000",
+            "highlight_text_color": "",
+            "spacing_bottom": 12
+          }
+        },
+        "text_qwgFVe": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our collection is more than just shoes; it's a curation of enduring elegance and enduring comfort. From classic silhouettes to contemporary designs, we celebrate the essence of timeless fashion that never fades. Each pair is meticulously crafted to be a staple in your wardrobe, effortlessly complementing your individuality and staying in stride with your dynamic lifestyle. Step into a world where trends may come and go, but our footwear remains an eternal expression of your personality and taste.</p>",
+            "size": 100,
+            "text_position": "left",
+            "spacing_bottom": 12
+          }
+        }
+      },
+      "block_order": [
+        "heading_t8n3Bj",
+        "text_qwgFVe"
+      ],
+      "settings": {
+        "show_accordion_divider": true,
+        "increase_border_radius": false,
+        "section_height": "five-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "four-fifty-height-mobile",
+        "layout": "inline",
+        "image_location": "right",
+        "image_width": "wide",
+        "block_bg_color": "",
+        "color_scheme": "",
+        "section_width": "wrapper--full",
+        "add_gutter": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "7111e5dd-411b-403f-ac09-e012e74ec262": {
+      "type": "section-press",
+      "blocks": {
+        "template--21638817317185__7111e5dd-411b-403f-ac09-e012e74ec262-press-1": {
+          "type": "press",
+          "settings": {
+            "text": "<p>Step into the future of fashion with Luxe, where every shoe tells a unique story of style.</p>",
+            "link": "",
+            "logo_width": 100
+          }
+        },
+        "template--21638817317185__7111e5dd-411b-403f-ac09-e012e74ec262-press-2": {
+          "type": "press",
+          "settings": {
+            "text": "<p>In the world of footwear, Luxe takes the lead, blending innovation and elegance seamlessly.</p>",
+            "link": "",
+            "logo_width": 100
+          }
+        },
+        "template--21638817317185__7111e5dd-411b-403f-ac09-e012e74ec262-press-3": {
+          "type": "press",
+          "settings": {
+            "text": "<p>Luxe — making waves in the fashion scene with shoes that speak volumes in style and substance.</p>",
+            "link": "",
+            "logo_width": 100
+          }
+        }
+      },
+      "block_order": [
+        "template--21638817317185__7111e5dd-411b-403f-ac09-e012e74ec262-press-1",
+        "template--21638817317185__7111e5dd-411b-403f-ac09-e012e74ec262-press-2",
+        "template--21638817317185__7111e5dd-411b-403f-ac09-e012e74ec262-press-3"
+      ],
+      "settings": {
+        "title": "Press",
+        "show_quotations": true,
+        "show_rounded_corners": false,
+        "logo_opacity": 50,
+        "autoplay": true,
+        "duration": 4,
+        "color_scheme": "",
+        "enable_slider_mobile": true,
+        "width": "wrapper--narrow",
+        "padding_top": 80,
+        "padding_bottom": 60
+      }
+    },
+    "section_blog_A69TRY": {
+      "type": "section-blog",
+      "settings": {
+        "blog": "news",
+        "blog_style": "photo",
+        "image_aspect_ratio": 1.3,
+        "rows": 1,
+        "columns": 3,
+        "columns_mobile": "1",
+        "show_tags": true,
+        "show_author": false,
+        "show_date": false,
+        "show_comments_count": false,
+        "default_color": "none",
+        "heading": "Our Journal",
+        "button_text": "",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--small",
+        "color_scheme": "",
+        "overlayed_text": "#ffffff",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_overlapping_images_Q3jQcn",
+    "f3de2af8-ee1a-4f42-8ddf-e82b5cd47040",
+    "4c8a5b2f-f1b2-4bcd-b0f8-ba9f6fc9ce9f",
+    "section_image_with_text_HN74jQ",
+    "section_image_with_text_Kmdmgh",
+    "3cf25647-55b1-4b25-9a0c-bb3a226ab1b7",
+    "9527b84f-6647-4abc-aa02-2703f4af8fcd",
+    "7111e5dd-411b-403f-ac09-e012e74ec262",
+    "section_blog_A69TRY"
+  ]
+}

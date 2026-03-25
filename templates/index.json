@@ -1,0 +1,1092 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_banner_image_xAXa9G": {
+      "type": "section-banner-image",
+      "blocks": {
+        "heading_8NrPM3": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Discover the <a href=\"/collections/new-arrivals\" title=\"New Arrivals\"><em>new classics</em></a> collection</p>",
+            "size": 110,
+            "heading_highlight_type": "underline",
+            "highlight_color": "#ffffff",
+            "highlight_text_color": "#ffffff"
+          }
+        },
+        "text_4CbPkJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Timeless elegance meets modern comfort</p>",
+            "size": 120
+          }
+        },
+        "button_HV6N9A": {
+          "type": "button",
+          "settings": {
+            "stacked_button": false,
+            "button_1_text": "Shop now",
+            "button_1_link": "shopify://collections/all",
+            "button_1_color": "btn--white",
+            "button_1_style": "btn--soft",
+            "button_1_size": "btn--large",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_color": "btn--white",
+            "button_2_style": "btn--outline",
+            "button_2_size": "btn--large"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8NrPM3",
+        "text_4CbPkJ",
+        "button_HV6N9A"
+      ],
+      "settings": {
+        "height": "seven-fifty-height",
+        "enable_mobile_height": true,
+        "mobile_height": "seven-fifty-height-mobile",
+        "overlay_type": "opacity",
+        "transition": "zoom-out",
+        "enable_zoom_animation": true,
+        "enable_card_scrolling": true,
+        "increase_border_radius": false,
+        "content_width": 80,
+        "text_position": "center",
+        "text_alignment": "text-center",
+        "mobile_text_position": "center",
+        "mobile_text_alignment": "center",
+        "color_scheme": "",
+        "show_text_background": false,
+        "bg_color": "",
+        "text_color": "",
+        "width": "wrapper--full",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_multicolumn_bMgDPK": {
+      "type": "section-multicolumn",
+      "blocks": {
+        "text_nKBkkr": {
+          "type": "text",
+          "settings": {
+            "column_width": 20,
+            "subheading": "The Essentials",
+            "title": "Shop by Category",
+            "heading_size": 160,
+            "text": "",
+            "text_size": 100,
+            "button_text": "Shop all products",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--large",
+            "bg_color": ""
+          }
+        },
+        "collection_Gj33Q6": {
+          "type": "collection",
+          "settings": {
+            "column_width": 20,
+            "collection": "classic-1",
+            "image_width": 100,
+            "aspect_ratio_desktop": 1.3,
+            "aspect_ratio_mobile": 1,
+            "title": "",
+            "heading_size": 120,
+            "show_products_count": true
+          }
+        },
+        "collection_yzY4hz": {
+          "type": "collection",
+          "settings": {
+            "column_width": 20,
+            "collection": "",
+            "image_width": 100,
+            "aspect_ratio_desktop": 1.3,
+            "aspect_ratio_mobile": 1,
+            "title": "",
+            "heading_size": 120,
+            "show_products_count": true
+          }
+        },
+        "collection_CfRRFH": {
+          "type": "collection",
+          "settings": {
+            "column_width": 20,
+            "collection": "",
+            "image_width": 100,
+            "aspect_ratio_desktop": 1.3,
+            "aspect_ratio_mobile": 1,
+            "title": "",
+            "heading_size": 120,
+            "show_products_count": true
+          }
+        },
+        "collection_RwLbUC": {
+          "type": "collection",
+          "settings": {
+            "column_width": 20,
+            "collection": "",
+            "image_width": 100,
+            "aspect_ratio_desktop": 1.3,
+            "aspect_ratio_mobile": 1,
+            "title": "",
+            "heading_size": 120,
+            "show_products_count": true
+          }
+        }
+      },
+      "block_order": [
+        "text_nKBkkr",
+        "collection_Gj33Q6",
+        "collection_yzY4hz",
+        "collection_CfRRFH",
+        "collection_RwLbUC"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 120,
+        "text": "",
+        "text_size": 100,
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "color_scheme": "",
+        "layout_mobile": "stacked",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_overlapping_images_VqJw6p": {
+      "type": "section-overlapping-images",
+      "settings": {
+        "text_position": "right",
+        "text_alignment": "center",
+        "images_width": 750,
+        "images_offset": 60,
+        "image_link_1": "",
+        "image_link_2": "",
+        "hide_image_2": false,
+        "subheading": "",
+        "title": "<p>Timeless footwear for the discerning individual who values quality and craft. <em>Made-to-order</em> with care, exclusively for you in the heart of Italy.</p>",
+        "heading_size": 70,
+        "heading_highlight_type": "underline",
+        "highlight_color": "#f8deab",
+        "highlight_text_color": "rgba(0,0,0,0)",
+        "description": "",
+        "text_size": 100,
+        "button_text": "Learn more",
+        "button_link": "",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--large",
+        "video_text": "",
+        "video_link": "",
+        "color_scheme": "scheme-1",
+        "animation": "horizontal",
+        "animation_intensity": 50,
+        "width": "wrapper--full-padded",
+        "padding_top": 20,
+        "padding_bottom": 80
+      }
+    },
+    "section_marquee_MXbxUr": {
+      "type": "section-marquee",
+      "blocks": {
+        "text_HRTyYh": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Impeccable design</p>",
+            "text_color": "",
+            "heading_highlight_type": "underline-hand-drawn",
+            "highlight_color": "#000000",
+            "highlight_text_color": "",
+            "icon_name": "none",
+            "icon_color": "",
+            "icon_width": 25,
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text_aH89bX": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em><strong>Luxe aesthetic</strong></em></p>",
+            "text_color": "",
+            "heading_highlight_type": "stroke",
+            "highlight_color": "#000000",
+            "highlight_text_color": "rgba(0,0,0,0)",
+            "icon_name": "none",
+            "icon_color": "",
+            "icon_width": 25,
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "text_HRTyYh",
+        "text_aH89bX"
+      ],
+      "settings": {
+        "layout": "marquee-with-parallax",
+        "show_top_border": false,
+        "show_bottom_border": false,
+        "padding": 10,
+        "marquee_speed": 100,
+        "direction": "ticker-ltr",
+        "slider_speed": 7,
+        "show_arrows": false,
+        "text_caps": true,
+        "type_font": "archivo_n4",
+        "text_size": 550,
+        "text_size_mobile": 80,
+        "letter_spacing": -25,
+        "message_spacing": 25,
+        "color_scheme": "scheme-1",
+        "color": "#000000",
+        "border_color": "#000000",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_shop_the_look_banner_4dgnmL": {
+      "type": "section-shop-the-look-banner",
+      "blocks": {
+        "product_hQhi9V": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "position_x_desktop": 54,
+            "position_y_desktop": 60,
+            "position_x_mobile": 34,
+            "position_y_mobile": 62,
+            "hide_info_bubbles_desktop": false,
+            "info_bubbles_position_desktop": 55,
+            "hide_info_bubbles_mobile": false,
+            "info_bubbles_position_mobile": 0
+          }
+        },
+        "product_tTU77q": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "",
+            "position_x_desktop": 69,
+            "position_y_desktop": 46,
+            "position_x_mobile": 75,
+            "position_y_mobile": 45,
+            "hide_info_bubbles_desktop": false,
+            "info_bubbles_position_desktop": 5,
+            "hide_info_bubbles_mobile": false,
+            "info_bubbles_position_mobile": 30
+          }
+        },
+        "product_dXQW6d": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "",
+            "position_x_desktop": 43,
+            "position_y_desktop": 70,
+            "position_x_mobile": 39,
+            "position_y_mobile": 66,
+            "hide_info_bubbles_desktop": false,
+            "info_bubbles_position_desktop": 15,
+            "hide_info_bubbles_mobile": false,
+            "info_bubbles_position_mobile": 25
+          }
+        }
+      },
+      "block_order": [
+        "product_hQhi9V",
+        "product_tTU77q",
+        "product_dXQW6d"
+      ],
+      "settings": {
+        "aspect_ratio_desktop": 0.5,
+        "show_arrow": false,
+        "initial_open_card": false,
+        "product_card_aspect_ratio": 1.1,
+        "button_color": "btn--black",
+        "button_style": "btn--outline",
+        "title": "",
+        "heading_size": 120,
+        "text": "",
+        "text_size": 100,
+        "text_alignment": "text-left",
+        "aspect_ratio_mobile": 1.5,
+        "popup_heading": "Shop the Look",
+        "show_free_shipping_message": true,
+        "hotspot_color": "",
+        "color_scheme": "",
+        "hotspot_contents_bg_color": "#f1f1f1",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_content_wxGeMi": {
+      "type": "section-custom-content",
+      "blocks": {
+        "image_nEBxhX": {
+          "type": "image",
+          "settings": {
+            "text_position": "bottom-center",
+            "overlay_type": "disabled",
+            "title": "Current Favorites",
+            "heading_size": 100,
+            "image_text": "<p>Must-have styles of the season</p>",
+            "text_size": 100,
+            "show_text_background": false,
+            "bg_color": "",
+            "text_color": "",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        },
+        "image_eMd4aw": {
+          "type": "image",
+          "settings": {
+            "text_position": "bottom-center",
+            "overlay_type": "disabled",
+            "title": "Style Icons",
+            "heading_size": 100,
+            "image_text": "<p>The shoes that set trends</p>",
+            "text_size": 100,
+            "show_text_background": false,
+            "bg_color": "",
+            "text_color": "",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "image_nEBxhX",
+        "image_eMd4aw"
+      ],
+      "settings": {
+        "height": "six-fifty-height",
+        "enable_mobile_height": true,
+        "mobile_height": "four-fifty-height-mobile",
+        "color_scheme": "scheme-7",
+        "reverse_blocks": false,
+        "width": "wrapper",
+        "add_gutter": true,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_countdown_F3bM7D": {
+      "type": "section-countdown",
+      "blocks": {
+        "subheading_UYhjHD": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p>Countdown is on</p>",
+            "size": 75
+          }
+        },
+        "heading_9AhACD": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Shop the sale before it ends</p>",
+            "size": 70,
+            "heading_highlight_type": "underline-hand-drawn",
+            "highlight_color": "#000000",
+            "highlight_text_color": ""
+          }
+        },
+        "timer_iyPx9E": {
+          "type": "timer",
+          "settings": {
+            "end_date": "2026-1-30",
+            "end_time": "11:59",
+            "period": "am",
+            "end_message": "",
+            "digit_size": 140,
+            "unit_size": 100,
+            "bg_color": "rgba(0,0,0,0)",
+            "bg_opacity": 100
+          }
+        },
+        "button_XYVdPA": {
+          "type": "button",
+          "settings": {
+            "button_1_text": "Shop now",
+            "button_1_link": "shopify://collections/all",
+            "button_1_color": "btn--black",
+            "button_1_style": "btn--text",
+            "button_1_size": "btn--medium",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_color": "btn--black",
+            "button_2_style": "btn--solid",
+            "button_2_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_UYhjHD",
+        "heading_9AhACD",
+        "timer_iyPx9E",
+        "button_XYVdPA"
+      ],
+      "settings": {
+        "layout_style": "inline",
+        "text_alignment": "center",
+        "height": "150",
+        "enable_mobile_height": false,
+        "mobile_height": "400",
+        "overlay_type": "disabled",
+        "enable_zoom_animation": true,
+        "color_scheme": "",
+        "text_width": "normal",
+        "width": "wrapper",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_collection_qaa4Yk": {
+      "type": "section-collection",
+      "settings": {
+        "collection": "",
+        "products_layout": "grid",
+        "products_limit": 8,
+        "products_per_row_on_desktop": 4,
+        "columns_mobile": "2",
+        "text_alignment": "text-left",
+        "title": "<p>Handbags</p>",
+        "heading_size": 100,
+        "heading_highlight_type": "circle",
+        "highlight_color": "#000000",
+        "highlight_text_color": "#000000",
+        "text": "<p>Beautifully designed, thoughtfully made</p>",
+        "text_size": 100,
+        "button_position": "top",
+        "button_text": "Shop All Products",
+        "button_color": "btn--black",
+        "button_style": "btn--outline",
+        "button_size": "btn--large",
+        "color_scheme": "",
+        "enable_slider_mobile": false,
+        "width": "wrapper--full-padded",
+        "padding_top": 62,
+        "padding_bottom": 62
+      }
+    },
+    "section_collection_links_spotlight_baKBEx": {
+      "type": "section-collection-links-spotlight",
+      "blocks": {
+        "collection_e8abRN": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": "",
+            "heading_size": 175,
+            "button_text": "Shop now",
+            "button_link": "",
+            "button_color": "btn--primary",
+            "button_style": "btn--solid",
+            "button_size": "btn--medium",
+            "button_show_arrow": true,
+            "background_color": "#e7d9df"
+          }
+        },
+        "collection_i3mFLg": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": "",
+            "heading_size": 175,
+            "button_text": "Shop now",
+            "button_link": "",
+            "button_color": "btn--primary",
+            "button_style": "btn--solid",
+            "button_size": "btn--medium",
+            "button_show_arrow": false,
+            "background_color": "#e9e1c3"
+          }
+        },
+        "collection_EmNajJ": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": "",
+            "heading_size": 175,
+            "button_text": "Shop now",
+            "button_link": "",
+            "button_color": "btn--primary",
+            "button_style": "btn--solid",
+            "button_size": "btn--medium",
+            "button_show_arrow": false,
+            "background_color": "#bca38b"
+          }
+        },
+        "collection_ACwYdi": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": "",
+            "heading_size": 175,
+            "button_text": "Shop now",
+            "button_link": "",
+            "button_color": "btn--primary",
+            "button_style": "btn--solid",
+            "button_size": "btn--medium",
+            "button_show_arrow": false,
+            "background_color": "#bc8b93"
+          }
+        },
+        "collection_96PmB4": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "title": "",
+            "heading_size": 175,
+            "button_text": "Shop now",
+            "button_link": "",
+            "button_color": "btn--primary",
+            "button_style": "btn--solid",
+            "button_size": "btn--medium",
+            "button_show_arrow": false,
+            "background_color": "#f2eedf"
+          }
+        }
+      },
+      "block_order": [
+        "collection_e8abRN",
+        "collection_i3mFLg",
+        "collection_EmNajJ",
+        "collection_ACwYdi",
+        "collection_96PmB4"
+      ],
+      "name": "Collection Links: Spotlight",
+      "settings": {
+        "image_aspect_ratio": 1,
+        "desktop_layout": "",
+        "section_height": "six-fifty-height",
+        "mobile_layout": "",
+        "enable_mobile_height": false,
+        "mobile_section_height": "five-fifty-height-mobile",
+        "title": "The Lineup",
+        "heading_size": 145,
+        "text": "",
+        "text_size": 100,
+        "color_scheme": "scheme-2",
+        "width": "wrapper--full",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "section_products_with_image_md883V": {
+      "type": "section-products-with-image",
+      "settings": {
+        "collection": "",
+        "product_list": [],
+        "products_layout": "split-left",
+        "products_limit": 8,
+        "products_per_row_on_desktop": "2",
+        "columns_mobile": "2",
+        "overlay_type": "disabled",
+        "text_position": "middle-center",
+        "title": "<p>New arrivals</p>",
+        "heading_size": 140,
+        "heading_highlight_type": "circle",
+        "highlight_color": "#fef8e5",
+        "highlight_text_color": "#000000",
+        "text": "<p>Discover the collection</p>",
+        "text_size": 115,
+        "button_text": "Shop Now",
+        "button_link": "",
+        "button_color": "btn--white",
+        "button_style": "btn--text",
+        "button_size": "btn--large",
+        "color_scheme": "scheme-1",
+        "show_text_background": false,
+        "bg_color": "",
+        "text_color": "#fbfbfb",
+        "enable_slider_mobile": false,
+        "width": "wrapper--full-padded",
+        "padding_top": 64,
+        "padding_bottom": 80
+      }
+    },
+    "section_video_W4CNi6": {
+      "type": "section-video",
+      "settings": {
+        "video_height": "six-fifty-height",
+        "enable_mobile_height": true,
+        "mobile_height": "six-fifty-height-mobile",
+        "text_width": "normal",
+        "text_position": "middle-center",
+        "video_link_bg": "",
+        "video_link": "",
+        "overlay_type": "disabled",
+        "title": "<p>Fall/Winter Lookbook</p>",
+        "heading_size": 100,
+        "heading_highlight_type": "underline-hand-drawn",
+        "highlight_color": "#000000",
+        "highlight_text_color": "",
+        "text": "",
+        "text_size": 100,
+        "button_1_text": "Shop the lookbook",
+        "button_1_link": "",
+        "button_1_color": "btn--white",
+        "button_1_style": "btn--soft",
+        "button_1_size": "btn--medium",
+        "button_2_text": "",
+        "button_2_link": "",
+        "button_2_color": "btn--black",
+        "button_2_style": "btn--solid",
+        "button_2_size": "btn--medium",
+        "color_scheme": "",
+        "show_text_background": false,
+        "bg_color": "",
+        "text_color": ""
+      }
+    },
+    "section_multicolumn_PBbKqi": {
+      "type": "section-multicolumn",
+      "blocks": {
+        "text_pH86rK": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "column_width": 25,
+            "subheading": "Current faves",
+            "title": "Bestsellers",
+            "heading_size": 140,
+            "text": "",
+            "text_size": 100,
+            "button_text": "Shop all bestsellers",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--large",
+            "bg_color": "#f1f1f1"
+          }
+        },
+        "image_BVhh3r": {
+          "type": "image",
+          "settings": {
+            "column_width": 25,
+            "image_width": 66,
+            "aspect_ratio_desktop": 1.4,
+            "aspect_ratio_mobile": 1,
+            "title": "",
+            "heading_size": 120,
+            "text": "",
+            "text_size": 100,
+            "button_text": "Odette Flats",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--outline",
+            "button_size": "btn--small"
+          }
+        },
+        "image_bcC3nW": {
+          "type": "image",
+          "settings": {
+            "column_width": 25,
+            "image_width": 66,
+            "aspect_ratio_desktop": 1.4,
+            "aspect_ratio_mobile": 1,
+            "title": "",
+            "heading_size": 120,
+            "text": "",
+            "text_size": 100,
+            "button_text": "Lola Sandals",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--outline",
+            "button_size": "btn--small"
+          }
+        },
+        "image_QqPzCc": {
+          "type": "image",
+          "settings": {
+            "column_width": 25,
+            "image_width": 66,
+            "aspect_ratio_desktop": 1.4,
+            "aspect_ratio_mobile": 1,
+            "title": "",
+            "heading_size": 120,
+            "text": "",
+            "text_size": 100,
+            "button_text": "Thalassa Ballet Flat",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--outline",
+            "button_size": "btn--small"
+          }
+        },
+        "image_Jk7tyz": {
+          "type": "image",
+          "settings": {
+            "column_width": 25,
+            "image_width": 66,
+            "aspect_ratio_desktop": 1.4,
+            "aspect_ratio_mobile": 1,
+            "title": "",
+            "heading_size": 120,
+            "text": "",
+            "text_size": 100,
+            "button_text": "Ally Boots",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--outline",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "text_pH86rK",
+        "image_BVhh3r",
+        "image_bcC3nW",
+        "image_QqPzCc",
+        "image_Jk7tyz"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": 120,
+        "text": "",
+        "text_size": 100,
+        "align_heading": "text-left",
+        "align_text": "text-left",
+        "color_scheme": "",
+        "layout_mobile": "stacked",
+        "width": "wrapper--full-padded",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "section_promotion_row_WJgpbF": {
+      "type": "section-promotion-row",
+      "blocks": {
+        "column_xaLwDg": {
+          "type": "column",
+          "settings": {
+            "subheading": "<p>Lookbook</p>",
+            "subheading_size": 90,
+            "heading": "<p>New aesthetics</p>",
+            "heading_size": 205,
+            "heading_highlight_type": "underline",
+            "highlight_color": "#ffffff",
+            "highlight_text_color": "#ffffff",
+            "description": "",
+            "description_size": 80,
+            "disclaimer": "",
+            "disclaimer_size": 75,
+            "button_text": "View collection",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "bg_color": "#0d0d0d",
+            "gradient_background": "linear-gradient(57deg, rgba(13, 13, 13, 1) 8%, rgba(13, 13, 13, 1) 83%)",
+            "text_color": "#ffffff",
+            "overlay_type": "disabled"
+          }
+        },
+        "column_bUHX6r": {
+          "type": "column",
+          "settings": {
+            "subheading": "<p>In-store and online</p>",
+            "subheading_size": 90,
+            "heading": "<p>30% OFF</p>",
+            "heading_size": 295,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#ffffff",
+            "highlight_text_color": "#ffffff",
+            "description": "",
+            "description_size": 100,
+            "disclaimer": "*Ends 11:59pm PST",
+            "disclaimer_size": 80,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small",
+            "bg_color": "#0d0d0d",
+            "gradient_background": "linear-gradient(228deg, rgba(13, 13, 13, 1) 14%, rgba(13, 13, 13, 1) 83%)",
+            "text_color": "#ffffff",
+            "overlay_type": "disabled"
+          }
+        }
+      },
+      "block_order": [
+        "column_xaLwDg",
+        "column_bUHX6r"
+      ],
+      "settings": {
+        "layout": "2",
+        "count_up_enabled": true,
+        "count_up_duration": 50,
+        "height": "400",
+        "enable_mobile_height": false,
+        "mobile_height": "400",
+        "color_scheme": "",
+        "enable_slider_mobile": false,
+        "columns_mobile": "1",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "b121e2bc-427e-47ea-b887-0302f086b3e6": {
+      "type": "section-text",
+      "blocks": {
+        "f289501a-4b0d-4dd3-a89d-a6061e4037d6": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Effortless elegance, trailblazing style. Explore our collection of shoes & bags from <a href=\"/collections/ankle-boots\" title=\"Ankle Boots\"><em>chic boots</em></a> & <a href=\"/collections/loafers\" title=\"Loafers\"><em>loafers</em></a> to <a href=\"/collections/handbags\" title=\"Handbags\"><em>exquisite carryalls</em></a>, elevate any outfit.</p>",
+            "size": 155,
+            "heading_highlight_type": "underline",
+            "highlight_color": "#000000",
+            "highlight_text_color": "#0b0b0b"
+          }
+        }
+      },
+      "block_order": [
+        "f289501a-4b0d-4dd3-a89d-a6061e4037d6"
+      ],
+      "settings": {
+        "scroll_reveal_text": false,
+        "text_position": "left",
+        "color_scheme": "scheme-2",
+        "width": "wrapper--full-padded",
+        "padding_top": 62,
+        "padding_bottom": 22
+      }
+    },
+    "section_sticky_images_and_text_WQNPPK": {
+      "type": "section-sticky-images-and-text",
+      "blocks": {
+        "slide_thPK9b": {
+          "type": "slide",
+          "settings": {
+            "video_url": "",
+            "truncate_text": false,
+            "title_length": 10,
+            "content_length": 15,
+            "subheading": "2026 Lookbook",
+            "title": "<p>Cityscape chic</p>",
+            "heading_size": 130,
+            "content": "<p>From effortless heels, to elevated sneakers and ballet flats for every day, to boots that define the season — we're in love with this season's styles.</p>",
+            "text_size": 125,
+            "button_text": "View lookbook",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small",
+            "video_link": "",
+            "video_text": ""
+          }
+        },
+        "slide_8rx3rL": {
+          "type": "slide",
+          "settings": {
+            "video_url": "",
+            "truncate_text": true,
+            "title_length": 10,
+            "content_length": 15,
+            "subheading": "Strut in style",
+            "title": "<p>Urban elegance</p>",
+            "heading_size": 130,
+            "content": "<p>Boots that are timeless and add polish to any outfit, ensuring a versatile and chic addition to your wardrobe.</p>",
+            "text_size": 125,
+            "button_text": "Shop now",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--outline",
+            "button_size": "btn--medium",
+            "video_link": "",
+            "video_text": ""
+          }
+        },
+        "slide_XqN8Fm": {
+          "type": "slide",
+          "settings": {
+            "video_url": "",
+            "truncate_text": true,
+            "title_length": 10,
+            "content_length": 15,
+            "subheading": "2024 Lookbook",
+            "title": "<p>Discover the latest</p>",
+            "heading_size": 130,
+            "content": "<p>From elevated sneakers, to ballet flats for every day, to boots that define the season — we're in love with this season's styles.</p>",
+            "text_size": 125,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--large",
+            "video_link": "https://www.youtube.com/watch?v=Bwou66xEKzM&ab_channel=ALOHAS",
+            "video_text": "Play video"
+          }
+        }
+      },
+      "block_order": [
+        "slide_thPK9b",
+        "slide_8rx3rL",
+        "slide_XqN8Fm"
+      ],
+      "settings": {
+        "scroll_direction": "vertical",
+        "text_alignment": "left",
+        "image_position": "",
+        "space_around_images": true,
+        "image_width": "standard",
+        "aspect_ratio_desktop": 1.2,
+        "aspect_ratio_mobile": 1.5,
+        "show_single_text": true,
+        "color_scheme": "scheme-2",
+        "width": "wrapper--full",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "777edfd8-bbac-4831-b7b4-89636335228c": {
+      "type": "section-press",
+      "blocks": {
+        "template--17789769613633__777edfd8-bbac-4831-b7b4-89636335228c-167484223780db4171-0": {
+          "type": "press",
+          "settings": {
+            "text": "<p>Game-changing boots that are so well made. The attention to detail is second to none!</p>",
+            "link": "",
+            "logo_width": 140
+          }
+        },
+        "template--17789769613633__777edfd8-bbac-4831-b7b4-89636335228c-167484223780db4171-1": {
+          "type": "press",
+          "settings": {
+            "text": "<p>Sustainably made while staying on trend? Obsessed!</p>",
+            "link": "",
+            "logo_width": 140
+          }
+        },
+        "template--17789769613633__777edfd8-bbac-4831-b7b4-89636335228c-167484223780db4171-2": {
+          "type": "press",
+          "settings": {
+            "text": "<p>Perfect everyday bags! High-quality materials and beautifully handcrafted.</p>",
+            "link": "",
+            "logo_width": 140
+          }
+        },
+        "bd859906-f228-4b51-b1ad-f023854c2e29": {
+          "type": "press",
+          "settings": {
+            "text": "<p>This accessories brand is the only place I buy my shoes and handbags. </p>",
+            "link": "",
+            "logo_width": 140
+          }
+        }
+      },
+      "block_order": [
+        "template--17789769613633__777edfd8-bbac-4831-b7b4-89636335228c-167484223780db4171-0",
+        "template--17789769613633__777edfd8-bbac-4831-b7b4-89636335228c-167484223780db4171-1",
+        "template--17789769613633__777edfd8-bbac-4831-b7b4-89636335228c-167484223780db4171-2",
+        "bd859906-f228-4b51-b1ad-f023854c2e29"
+      ],
+      "settings": {
+        "title": "Press",
+        "show_quotations": false,
+        "show_rounded_corners": false,
+        "logo_opacity": 50,
+        "autoplay": true,
+        "duration": 4,
+        "color_scheme": "",
+        "enable_slider_mobile": true,
+        "width": "wrapper--narrow",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "section_split_images_LgGWan": {
+      "type": "section-split-images",
+      "blocks": {
+        "image_7Fdi7C": {
+          "type": "image",
+          "settings": {}
+        },
+        "image_bGrbTh": {
+          "type": "image",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "image_7Fdi7C",
+        "image_bGrbTh"
+      ],
+      "settings": {
+        "image_height": "full-height",
+        "enable_mobile_height": true,
+        "mobile_image_height": "five-fifty-height-mobile",
+        "mobile_layout": "first-block",
+        "text_position": "middle-center",
+        "overlay_type": "disabled",
+        "width": "wrapper--narrow",
+        "title": "<p>Beyond trends</p>",
+        "heading_size": 140,
+        "heading_highlight_type": "italics",
+        "highlight_color": "#fef8e5",
+        "highlight_text_color": "#000000",
+        "text": "Always in style, always in vogue",
+        "text_size": 100,
+        "button_1_text": "Shop Footwear",
+        "button_1_link": "",
+        "button_1_color": "btn--white",
+        "button_1_style": "btn--solid",
+        "button_1_size": "btn--large",
+        "button_2_text": "Shop Handbags",
+        "button_2_link": "",
+        "button_2_color": "btn--white",
+        "button_2_style": "btn--outline",
+        "button_2_size": "btn--large",
+        "color_scheme": "",
+        "show_text_background": false,
+        "bg_color": "",
+        "text_color": ""
+      }
+    }
+  },
+  "order": [
+    "section_banner_image_xAXa9G",
+    "section_multicolumn_bMgDPK",
+    "section_overlapping_images_VqJw6p",
+    "section_marquee_MXbxUr",
+    "section_shop_the_look_banner_4dgnmL",
+    "section_custom_content_wxGeMi",
+    "section_countdown_F3bM7D",
+    "section_collection_qaa4Yk",
+    "section_collection_links_spotlight_baKBEx",
+    "section_products_with_image_md883V",
+    "section_video_W4CNi6",
+    "section_multicolumn_PBbKqi",
+    "section_promotion_row_WJgpbF",
+    "b121e2bc-427e-47ea-b887-0302f086b3e6",
+    "section_sticky_images_and_text_WQNPPK",
+    "777edfd8-bbac-4831-b7b4-89636335228c",
+    "section_split_images_LgGWan"
+  ]
+}

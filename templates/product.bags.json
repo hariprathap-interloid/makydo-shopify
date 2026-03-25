@@ -1,0 +1,686 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "subheading": "breadcrumbs",
+            "title_size": 100,
+            "padding_bottom": 0
+          }
+        },
+        "price_TkRzVe": {
+          "type": "price",
+          "settings": {
+            "price_size": 130,
+            "bold_price": false,
+            "padding_bottom": 20
+          }
+        },
+        "inventory_countdown": {
+          "type": "inventory_countdown",
+          "settings": {
+            "max_inventory": 10,
+            "hide_inventory_count": false,
+            "padding_bottom": 20
+          }
+        },
+        "5186c3d3-44bd-4e3d-b8f2-7ed60a54701e": {
+          "type": "siblings",
+          "disabled": true,
+          "settings": {
+            "text": "Color",
+            "padding_bottom": 20
+          }
+        },
+        "form": {
+          "type": "form",
+          "settings": {
+            "show_labels": true,
+            "show_quantity": true,
+            "show_payment_button": true,
+            "padding_bottom": 20
+          }
+        },
+        "fit_guide_qkGgjD": {
+          "type": "fit-guide",
+          "settings": {
+            "heading": "Fit",
+            "selected_segment": "4",
+            "left_label": "Small",
+            "middle_label": "True to size",
+            "right_label": "Large",
+            "fit_color": "",
+            "padding_bottom": 20
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "enable_full_width": false,
+            "padding_bottom": 30
+          }
+        },
+        "product_accordion": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_style": "collapsible",
+            "show_description": false,
+            "show_read_more": true,
+            "open_by_default": false,
+            "enable_full_width": false,
+            "tabs_bg_color": "",
+            "show_accordion_divider": false,
+            "line_thickness": "normal",
+            "accordion_heading": "Materials",
+            "heading_style": "font-body",
+            "accordion_page": "",
+            "padding_bottom": 6
+          }
+        },
+        "e9784512-25e4-4f83-a6b7-84c64eebda16": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 6
+          }
+        },
+        "98931b3e-7f10-46fa-abe7-32d21d7b94d5": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_style": "collapsible",
+            "show_description": false,
+            "show_read_more": true,
+            "open_by_default": false,
+            "enable_full_width": false,
+            "tabs_bg_color": "",
+            "show_accordion_divider": false,
+            "line_thickness": "normal",
+            "accordion_heading": "Fit Notes",
+            "heading_style": "font-body",
+            "accordion_page": "",
+            "padding_bottom": 6
+          }
+        },
+        "2fb813e0-0007-46d7-8c12-6fbcaccf6eaf": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 34
+          }
+        },
+        "upsell": {
+          "type": "upsell",
+          "settings": {
+            "padding_bottom": 2
+          }
+        },
+        "1503c38d-d411-429c-949e-acaa47be3a0f": {
+          "type": "divider",
+          "disabled": true,
+          "settings": {
+            "show_line": false,
+            "padding_bottom": 20
+          }
+        },
+        "ae60b856-4e3b-4fc3-8dcd-c5a2e63b7bec": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "mail",
+            "icon_color": "",
+            "icon_width": 20,
+            "icon_text": "Free 30 Days Returns",
+            "text_size": 85,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "",
+            "padding_bottom": 12
+          }
+        },
+        "3b3b682f-581e-4f9b-9a1c-9a929def98c9": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "package",
+            "icon_color": "",
+            "icon_width": 20,
+            "icon_text": "Free shipping on orders over $100",
+            "text_size": 85,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "",
+            "padding_bottom": 24
+          }
+        },
+        "4964b7a4-77a2-45df-9f14-d7e27aa51ee4": {
+          "type": "divider",
+          "disabled": true,
+          "settings": {
+            "show_line": false,
+            "padding_bottom": 20
+          }
+        },
+        "bd4f5c59-57f6-4ae8-908d-b37520c90fa8": {
+          "type": "text",
+          "settings": {
+            "title": "<p><strong>Have questions?</strong></p><p><a href=\"/pages/contact\" title=\"Contact\">Get in touch</a> with us at any time.</p>",
+            "text_alignment": "left",
+            "padding_bottom": 20
+          }
+        },
+        "79456b70-b1e2-4ce3-9c45-b7047cdc4d3a": {
+          "type": "feature",
+          "disabled": true,
+          "settings": {
+            "icon_name": "award",
+            "icon_width": 20,
+            "title": "Feature",
+            "text": "<p>This content type will accept <strong>rich text</strong> to help with adding styles and links to additional pages or content. Use this to add supplementary information to help your buyers.</p>",
+            "bg_color": "#f7f9fa",
+            "text_color": "#000000",
+            "padding_bottom": 20
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price_TkRzVe",
+        "inventory_countdown",
+        "5186c3d3-44bd-4e3d-b8f2-7ed60a54701e",
+        "form",
+        "fit_guide_qkGgjD",
+        "description",
+        "product_accordion",
+        "e9784512-25e4-4f83-a6b7-84c64eebda16",
+        "98931b3e-7f10-46fa-abe7-32d21d7b94d5",
+        "2fb813e0-0007-46d7-8c12-6fbcaccf6eaf",
+        "upsell",
+        "1503c38d-d411-429c-949e-acaa47be3a0f",
+        "ae60b856-4e3b-4fc3-8dcd-c5a2e63b7bec",
+        "3b3b682f-581e-4f9b-9a1c-9a929def98c9",
+        "4964b7a4-77a2-45df-9f14-d7e27aa51ee4",
+        "bd4f5c59-57f6-4ae8-908d-b37520c90fa8",
+        "79456b70-b1e2-4ce3-9c45-b7047cdc4d3a"
+      ],
+      "settings": {
+        "product_sticky_enable": true,
+        "image_layout": "grid",
+        "image_width": "large",
+        "product_image_aspect_ratio": true,
+        "show_cart_bar": true,
+        "enable_zoom": true,
+        "enable_video_looping": false,
+        "color_scheme": "",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "c107fe89-ceca-4d0a-bdda-fd16c689a9fc": {
+      "type": "section-image-with-text",
+      "disabled": true,
+      "settings": {
+        "show_accordion_divider": true,
+        "increase_border_radius": false,
+        "section_height": "six-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "four-fifty-height-mobile",
+        "layout": "overlay",
+        "image_location": "left",
+        "image_width": "standard",
+        "block_bg_color": "",
+        "color_scheme": "",
+        "section_width": "wrapper",
+        "add_gutter": true,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "c0c71513-4987-4d84-b041-3ad1c047cb21": {
+      "type": "section-text",
+      "blocks": {
+        "template--18682361446721__c0c71513-4987-4d84-b041-3ad1c047cb21-1682571691a955b3be-0": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 5
+          }
+        },
+        "template--18682361446721__c0c71513-4987-4d84-b041-3ad1c047cb21-1682571691a955b3be-1": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Our Story</p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000"
+          }
+        },
+        "template--18682361446721__c0c71513-4987-4d84-b041-3ad1c047cb21-1682571691a955b3be-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+            "size": 100
+          }
+        },
+        "template--18682361446721__c0c71513-4987-4d84-b041-3ad1c047cb21-1682571691a955b3be-3": {
+          "type": "button",
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "template--18682361446721__c0c71513-4987-4d84-b041-3ad1c047cb21-1682571691a955b3be-0",
+        "template--18682361446721__c0c71513-4987-4d84-b041-3ad1c047cb21-1682571691a955b3be-1",
+        "template--18682361446721__c0c71513-4987-4d84-b041-3ad1c047cb21-1682571691a955b3be-2",
+        "template--18682361446721__c0c71513-4987-4d84-b041-3ad1c047cb21-1682571691a955b3be-3"
+      ],
+      "disabled": true,
+      "settings": {
+        "scroll_reveal_text": false,
+        "text_position": "center",
+        "color_scheme": "",
+        "width": "wrapper--narrow",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "16759609200bcbe37b": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "ea16e454-d291-46d7-95ef-ec49c8ceb831": {
+      "type": "section-accordions",
+      "blocks": {
+        "template--17996910723393__ea16e454-d291-46d7-95ef-ec49c8ceb831-16765612464f06fde5-0": {
+          "type": "text",
+          "settings": {
+            "title": "How do you price your products?",
+            "text": "<p>Transparent pricing for shoes means that customers can easily see the cost of shoes before they make a purchase. This helps to ensure that customers are not surprised by hidden fees or additional costs when they make a purchase. Transparent pricing also allows customers to compare prices across different retailers, which can help them make the best decision for their budget.</p>"
+          }
+        },
+        "template--17996910723393__ea16e454-d291-46d7-95ef-ec49c8ceb831-16765612464f06fde5-1": {
+          "type": "text",
+          "settings": {
+            "title": "Do you offer warranty for your products?",
+            "text": "<p>All our products are subject to quality control.<br/><br/>Our warranty provides a guarantee against manufacturer defects.<br/><br/>The guarantee covers any manufacturing, design, or material defect. Please notify us within 2 months of noticing any defects.<br/><br/>It does not cover blows, improper use, or other issues that are not attributable to a manufacturer defects.</p>"
+          }
+        },
+        "template--17996910723393__ea16e454-d291-46d7-95ef-ec49c8ceb831-16765612464f06fde5-2": {
+          "type": "text",
+          "settings": {
+            "title": "How do I take care of my shoes?",
+            "text": "<p>1. Clean your shoes regularly. Use a soft cloth or a brush to remove dirt and debris from the surface.</p><p>2. Protect your shoes from water damage. Use a water-resistant spray or a waterproofing agent to prevent water from seeping into the fabric.</p><p>3. Stuff your shoes with newspaper or tissue paper when not in use. This will help them keep their shape.</p><p>4. Store your shoes in a cool, dry place. Avoid storing them in direct sunlight or damp areas</p>"
+          }
+        },
+        "template--17996910723393__ea16e454-d291-46d7-95ef-ec49c8ceb831-16765612464f06fde5-3": {
+          "type": "text",
+          "settings": {
+            "title": "What if I'm not sure about sizing?",
+            "text": "<p>To determine your shoe size, you can measure your foot length using a ruler or measuring tape. Place the measuring tool on the floor, and stand on it with your heel against the wall. Mark the length of your foot with a pen or pencil, and then measure the distance from the wall to the mark. Compare this measurement to a shoe size chart to determine your shoe size.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--17996910723393__ea16e454-d291-46d7-95ef-ec49c8ceb831-16765612464f06fde5-0",
+        "template--17996910723393__ea16e454-d291-46d7-95ef-ec49c8ceb831-16765612464f06fde5-1",
+        "template--17996910723393__ea16e454-d291-46d7-95ef-ec49c8ceb831-16765612464f06fde5-2",
+        "template--17996910723393__ea16e454-d291-46d7-95ef-ec49c8ceb831-16765612464f06fde5-3"
+      ],
+      "settings": {
+        "layout": "two-columns",
+        "show_accordion_divider": true,
+        "line_thickness": "normal",
+        "subheading": "",
+        "title": "Frequently Asked Questions",
+        "type_style": "font-heading",
+        "heading_size": 120,
+        "text": "",
+        "tabs_bg_color": "rgba(0,0,0,0)",
+        "color_scheme": "",
+        "border_color": "",
+        "width": "wrapper--full-padded",
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "section_custom_content_JzJXcB": {
+      "type": "section-custom-content",
+      "blocks": {
+        "video_NKRCay": {
+          "type": "video",
+          "settings": {
+            "text_position": "middle-center",
+            "video_link": "",
+            "overlay_type": "disabled",
+            "video_size": "video-cover",
+            "title": "",
+            "heading_size": 100,
+            "video_text": "",
+            "text_size": 100,
+            "show_text_background": false,
+            "bg_color": "",
+            "text_color": "",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        },
+        "text_L9Ubtg": {
+          "type": "text",
+          "settings": {
+            "text_position": "center",
+            "top_image_width": 220,
+            "subheading": "Our current favorite",
+            "title": "Lizzie Oxfords",
+            "heading_size": 100,
+            "text": "<p>An instant classic</p>",
+            "text_size": 100,
+            "button_text": "Shop Lizzie",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--large",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_color": "btn--black",
+            "button_2_style": "btn--solid-border",
+            "button_2_size": "btn--small",
+            "bg_color": "#f1f1f1",
+            "text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_NKRCay",
+        "text_L9Ubtg"
+      ],
+      "settings": {
+        "height": "six-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "six-fifty-height-mobile",
+        "color_scheme": "",
+        "reverse_blocks": false,
+        "width": "wrapper--full-padded",
+        "add_gutter": true,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_CPJ3F3": {
+      "type": "section-text",
+      "blocks": {
+        "heading_DdpLX6": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>#soledesire</p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#fef8e5",
+            "highlight_text_color": "#000000"
+          }
+        },
+        "text_medQGU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>tag us on instagram to be featured</p>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "heading_DdpLX6",
+        "text_medQGU"
+      ],
+      "settings": {
+        "scroll_reveal_text": false,
+        "text_position": "left",
+        "color_scheme": "",
+        "width": "wrapper--full-padded",
+        "padding_top": 40,
+        "padding_bottom": 10
+      }
+    },
+    "section_columns_4mck6n": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_Xabkaf": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "@niakimoto1234",
+            "heading_size": 120,
+            "text": "",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--secondary",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        },
+        "text_block_AerJKA": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "@aishawilliams1234",
+            "heading_size": 120,
+            "text": "",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--secondary",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        },
+        "text_block_BgzaNA": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "@meichen1234",
+            "heading_size": 120,
+            "text": "",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--secondary",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        },
+        "text_block_KT33AQ": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "@priyakhan1234",
+            "heading_size": 120,
+            "text": "",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--secondary",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_Xabkaf",
+        "text_block_AerJKA",
+        "text_block_BgzaNA",
+        "text_block_KT33AQ"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 100,
+        "layout_desktop": "carousel",
+        "align_text": "text-left",
+        "columns": 4,
+        "show_images": true,
+        "show_borders": false,
+        "layout_mobile": "grid",
+        "columns_mobile": "1",
+        "equalize_height": true,
+        "desktop_aspect_ratio": 1,
+        "mobile_aspect_ratio": 1,
+        "color_scheme": "",
+        "color_borders": "#000000",
+        "width": "wrapper--full-padded",
+        "padding_top": 10,
+        "padding_bottom": 60
+      }
+    },
+    "related": {
+      "type": "related-products",
+      "blocks": {
+        "related_dgmaXy": {
+          "type": "related",
+          "settings": {
+            "title": "You may also like",
+            "product_recommendations_limit": 4
+          }
+        },
+        "recent_RnffVb": {
+          "type": "recent",
+          "settings": {
+            "title": "Recently viewed",
+            "product_recently_limit": 4
+          }
+        }
+      },
+      "block_order": [
+        "related_dgmaXy",
+        "recent_RnffVb"
+      ],
+      "settings": {
+        "enable_tabs": true,
+        "layout": "grid",
+        "columns_mobile": "1",
+        "type_style": "font-heading",
+        "tab_heading_size": 125,
+        "color_scheme": "",
+        "width": "wrapper--full-padded",
+        "padding_top": 40,
+        "padding_bottom": 60
+      }
+    },
+    "section_columns_QDHLFT": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_EWdJCd": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "Ethical Manufacturing",
+            "heading_size": 120,
+            "text": "<p>Hand-made in the best factories that are safe and give people a living wage</p>",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        },
+        "text_block_ePe8zj": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "Top Rated",
+            "heading_size": 120,
+            "text": "<p>Customer feedback is important to us and we always ensure that our products live up to standard</p>",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        },
+        "text_block_8fEmPV": {
+          "type": "text_block",
+          "settings": {
+            "image_width": 100,
+            "title": "Chat with a Stylist",
+            "heading_size": 120,
+            "text": "<p>Our stylists are available via email or appointments to find your right fit</p>",
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_block_EWdJCd",
+        "text_block_ePe8zj",
+        "text_block_8fEmPV"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": 120,
+        "layout_desktop": "carousel",
+        "align_text": "text-center",
+        "columns": 3,
+        "show_images": false,
+        "show_borders": true,
+        "layout_mobile": "stacked",
+        "columns_mobile": "1",
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "color_scheme": "",
+        "color_borders": "#000000",
+        "width": "wrapper",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "main",
+    "c107fe89-ceca-4d0a-bdda-fd16c689a9fc",
+    "c0c71513-4987-4d84-b041-3ad1c047cb21",
+    "16759609200bcbe37b",
+    "ea16e454-d291-46d7-95ef-ec49c8ceb831",
+    "section_custom_content_JzJXcB",
+    "section_text_CPJ3F3",
+    "section_columns_4mck6n",
+    "related",
+    "section_columns_QDHLFT"
+  ]
+}

@@ -1,0 +1,402 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "fefc9dd8-9ef9-45cc-8406-94d050f512e0": {
+      "type": "section-custom-content",
+      "blocks": {
+        "template--18682360856897__fefc9dd8-9ef9-45cc-8406-94d050f512e0-16825692321890d899-1": {
+          "type": "text",
+          "settings": {
+            "text_position": "center",
+            "top_image_width": 100,
+            "subheading": "",
+            "title": "{{ collection.title }}",
+            "heading_size": 100,
+            "text_size": 100,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_color": "btn--white",
+            "button_2_style": "btn--solid-border",
+            "button_2_size": "btn--small",
+            "bg_color": "#ffffff",
+            "text_color": ""
+          }
+        },
+        "template--18682360856897__fefc9dd8-9ef9-45cc-8406-94d050f512e0-16825692321890d899-0": {
+          "type": "image",
+          "settings": {
+            "text_position": "middle-center",
+            "overlay_type": "disabled",
+            "title": "",
+            "heading_size": 100,
+            "image_text": "",
+            "text_size": 100,
+            "show_text_background": false,
+            "bg_color": "",
+            "text_color": "",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "template--18682360856897__fefc9dd8-9ef9-45cc-8406-94d050f512e0-16825692321890d899-1",
+        "template--18682360856897__fefc9dd8-9ef9-45cc-8406-94d050f512e0-16825692321890d899-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "three-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "six-fifty-height-mobile",
+        "color_scheme": "",
+        "reverse_blocks": false,
+        "width": "wrapper--full-padded",
+        "add_gutter": false,
+        "padding_top": 60,
+        "padding_bottom": 30
+      }
+    },
+    "cb081573-22da-4c91-91b2-a807ceddb739": {
+      "type": "section-text",
+      "blocks": {
+        "template--17917808083265__cb081573-22da-4c91-91b2-a807ceddb739-1675973179f35538ce-1": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>{{ collection.title }}</p>",
+            "size": 150,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#fef8e5",
+            "highlight_text_color": "#000000"
+          }
+        },
+        "template--17917808083265__cb081573-22da-4c91-91b2-a807ceddb739-1675973179f35538ce-2": {
+          "type": "text",
+          "settings": {
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "template--17917808083265__cb081573-22da-4c91-91b2-a807ceddb739-1675973179f35538ce-1",
+        "template--17917808083265__cb081573-22da-4c91-91b2-a807ceddb739-1675973179f35538ce-2"
+      ],
+      "settings": {
+        "scroll_reveal_text": false,
+        "text_position": "center",
+        "color_scheme": "",
+        "width": "wrapper--narrow",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_list_butttons_LATXFb": {
+      "type": "section-list-butttons",
+      "blocks": {
+        "button_kTbGtb": {
+          "type": "button",
+          "settings": {
+            "heading": "Ballet Flats",
+            "overlay_type": "opacity",
+            "block_text_color": "#0d0d0d",
+            "bg_color": "#fbfbfb",
+            "border_color": "#0d0d0d"
+          }
+        },
+        "button_9RTqj3": {
+          "type": "button",
+          "settings": {
+            "heading": "Boots",
+            "overlay_type": "opacity",
+            "block_text_color": "#0d0d0d",
+            "bg_color": "#fbfbfb",
+            "border_color": "#0d0d0d"
+          }
+        },
+        "button_eWEdMN": {
+          "type": "button",
+          "settings": {
+            "heading": "Heels",
+            "overlay_type": "opacity",
+            "block_text_color": "#0d0d0d",
+            "bg_color": "#fbfbfb",
+            "border_color": "#0d0d0d"
+          }
+        },
+        "button_mxHNXd": {
+          "type": "button",
+          "settings": {
+            "heading": "Loafers",
+            "overlay_type": "opacity",
+            "block_text_color": "#0d0d0d",
+            "bg_color": "#fbfbfb",
+            "border_color": "#0d0d0d"
+          }
+        },
+        "button_hae4Bp": {
+          "type": "button",
+          "settings": {
+            "heading": "Mules",
+            "overlay_type": "opacity",
+            "block_text_color": "#0d0d0d",
+            "bg_color": "#fbfbfb",
+            "border_color": "#0d0d0d"
+          }
+        },
+        "button_LNLFLR": {
+          "type": "button",
+          "settings": {
+            "heading": "Sandals",
+            "overlay_type": "opacity",
+            "block_text_color": "#0d0d0d",
+            "bg_color": "#fbfbfb",
+            "border_color": "#0d0d0d"
+          }
+        }
+      },
+      "block_order": [
+        "button_kTbGtb",
+        "button_9RTqj3",
+        "button_eWEdMN",
+        "button_mxHNXd",
+        "button_hae4Bp",
+        "button_LNLFLR"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": 100,
+        "layout": "grid",
+        "alignment": "center",
+        "collections_per_row": 6,
+        "columns_mobile": "2",
+        "type_style": "button-typography",
+        "button_style": "square",
+        "text_size": 100,
+        "letter_spacing": 75,
+        "show_arrow": false,
+        "bg_color": "#ffffff",
+        "block_text_color": "#000000",
+        "border_color": "#000000",
+        "color_scheme": "",
+        "section_text_color": "",
+        "enable_slider_mobile": true,
+        "animations_enabled": false,
+        "width": "wrapper--full-padded",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_divider_pkUenD": {
+      "type": "section-divider",
+      "settings": {
+        "show_line": true,
+        "color_scheme": "",
+        "width": "wrapper--full-padded",
+        "padding_top": 30,
+        "padding_bottom": 0
+      }
+    },
+    "hero": {
+      "type": "collection-image-with-title",
+      "disabled": true,
+      "settings": {
+        "banner_height": "one-fifty-height",
+        "text_position": "middle-center",
+        "show_image": true,
+        "overlay_type": "disabled",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "subcollections": {
+      "type": "subcollections",
+      "disabled": true,
+      "settings": {
+        "subcollections": [],
+        "limit": 8,
+        "layout": "grid",
+        "image_source": "collection",
+        "image_aspect_ratio": 0.6,
+        "overlay_type": "disabled",
+        "color_scheme": "",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "collection",
+      "blocks": {
+        "10c213d4-2b96-4fdc-94a1-9377eb82543d": {
+          "type": "promo",
+          "settings": {
+            "promo_position": 4,
+            "width": "half",
+            "title": "<p>Exclusive sale event</p>",
+            "heading_size": 140,
+            "heading_highlight_type": "circle",
+            "highlight_color": "#ffeec1",
+            "highlight_text_color": "#000000",
+            "content": "Your favorites, now on sale",
+            "text_size": 105,
+            "text_position": "center",
+            "layout": "stacked",
+            "overlay_type": "disabled",
+            "promo_bg_color": "#d3d3d3",
+            "show_text_background": false,
+            "bg_color": "#1f0d01",
+            "text_color": "#fbfbfb",
+            "button_text": "Shop now",
+            "button_color": "btn--white",
+            "button_style": "btn--text",
+            "button_size": "btn--large"
+          }
+        },
+        "d9f02bdb-070d-4cff-b799-a5409d7c7c1d": {
+          "type": "promo",
+          "settings": {
+            "promo_position": 6,
+            "width": "auto",
+            "title": "",
+            "heading_size": 150,
+            "heading_highlight_type": "circle",
+            "highlight_color": "#ffeec1",
+            "highlight_text_color": "#000000",
+            "content": "",
+            "text_size": 100,
+            "text_position": "center",
+            "layout": "stacked",
+            "overlay_type": "disabled",
+            "promo_bg_color": "#d3d3d3",
+            "show_text_background": false,
+            "bg_color": "#1f0d01",
+            "text_color": "",
+            "button_text": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        },
+        "promo_qnDGJz": {
+          "type": "promo",
+          "settings": {
+            "promo_position": 13,
+            "width": "auto",
+            "title": "",
+            "heading_size": 150,
+            "heading_highlight_type": "circle",
+            "highlight_color": "#ffeec1",
+            "highlight_text_color": "#000000",
+            "content": "",
+            "text_size": 100,
+            "text_position": "center",
+            "layout": "stacked",
+            "overlay_type": "disabled",
+            "promo_bg_color": "#d3d3d3",
+            "show_text_background": false,
+            "bg_color": "#1f0d01",
+            "text_color": "",
+            "button_text": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        },
+        "promo_zAGMeE": {
+          "type": "promo",
+          "settings": {
+            "promo_position": 14,
+            "width": "half",
+            "title": "<p>2026 Lookbook</p>",
+            "heading_size": 120,
+            "heading_highlight_type": "circle",
+            "highlight_color": "#fef8e5",
+            "highlight_text_color": "#ffffff",
+            "content": "Take a peek at this season's styles",
+            "text_size": 105,
+            "text_position": "center",
+            "layout": "stacked",
+            "overlay_type": "disabled",
+            "promo_bg_color": "#d3d3d3",
+            "show_text_background": false,
+            "bg_color": "#d3d3d3",
+            "text_color": "#fbfbfb",
+            "button_text": "View now",
+            "button_color": "btn--white",
+            "button_style": "btn--text",
+            "button_size": "btn--large"
+          }
+        },
+        "promo_t6FCqT": {
+          "type": "promo",
+          "settings": {
+            "promo_position": 22,
+            "width": "half",
+            "title": "<p>Join the Luxe Collective</p>",
+            "heading_size": 140,
+            "heading_highlight_type": "circle",
+            "highlight_color": "#fbfbfb",
+            "highlight_text_color": "#ffffff",
+            "content": "Sign up for our newsletter for early access to sales",
+            "text_size": 100,
+            "text_position": "center",
+            "layout": "stacked",
+            "overlay_type": "disabled",
+            "promo_bg_color": "#d3d3d3",
+            "show_text_background": false,
+            "bg_color": "#d3d3d3",
+            "text_color": "#fbfbfb",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "10c213d4-2b96-4fdc-94a1-9377eb82543d",
+        "d9f02bdb-070d-4cff-b799-a5409d7c7c1d",
+        "promo_qnDGJz",
+        "promo_zAGMeE",
+        "promo_t6FCqT"
+      ],
+      "settings": {
+        "show_breadcrumbs": true,
+        "products_per_page": 24,
+        "enable_sorting": true,
+        "enable_filters": true,
+        "filters_layout": "open",
+        "show_more": true,
+        "filter_mode": "default",
+        "color_scheme": "",
+        "padding_top": 30,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "order": [
+    "fefc9dd8-9ef9-45cc-8406-94d050f512e0",
+    "cb081573-22da-4c91-91b2-a807ceddb739",
+    "section_list_butttons_LATXFb",
+    "section_divider_pkUenD",
+    "hero",
+    "subcollections",
+    "main"
+  ]
+}
