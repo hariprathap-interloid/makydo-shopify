@@ -4,7 +4,8 @@
     {%- render 'head' -%}
 
     {{ content_for_header }}
-  </head>{%- capture body_classes -%}
+  </head>
+  {%- capture body_classes -%}
 template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}
 {% if customer %} customer-logged-in{% endif %}
 {% if settings.show_rounded_corners %} body--rounded-corners{% endif %}
@@ -16,7 +17,8 @@ template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}
 {% if scheme_bg_color_brightness < 153 %} palette--dark{% else %} palette--light{% endif %}
   no-outline
 {%- endcapture -%}
-{%- assign body_classes = body_classes | strip_newlines | strip -%}<body id="{{ page_title | handle }}" class="{{ body_classes }}">
+  {%- assign body_classes = body_classes | strip_newlines | strip -%}
+  <body id="{{ page_title | handle }}" class="{{ body_classes }}">
     {%- render 'loading' -%}
 
     <a class="in-page-link skip-link" data-skip-content href="#MainContent">
@@ -27,7 +29,14 @@ template-{{ template | replace: '.', ' ' | truncatewords: 1, '' | handle }}
       {% sections 'group-header' %}
     </div>
     {% sections 'group-overlay' %}
-
+    
+    {% if settings.type_google_font %}
+      <span>
+        {{ settings.type_google_font |  escape }}
+      </span>
+     
+    {% endif %}
+   
     <main id="MainContent" class="main-content" data-main>
       {{ content_for_layout }}
     </main>

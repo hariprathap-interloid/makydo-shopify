@@ -3,17 +3,24 @@
 <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, minimum-scale=1.0">
 <link rel="canonical" href="{{ canonical_url }}">
 
-{%- unless settings.type_heading_font.system? and settings.type_base_font.system? -%}
-  <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
-{%- endunless -%}
-{%- unless settings.type_base_font.system? -%}
-  <link rel="preload" as="font" href="{{ settings.type_base_font | font_url }}" type="font/woff2" crossorigin>
-{%- endunless -%}
-{%- unless settings.type_heading_font.system? -%}
-  <link rel="preload" as="font" href="{{ settings.type_heading_font | font_url }}" type="font/woff2" crossorigin>
-{%- endunless -%}
+{% if settings.enable_custom_font %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {{ settings.type_google_font_url }}
+{% else %}
+  {%- unless settings.type_heading_font.system? and settings.type_base_font.system? -%}
+    <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+  {%- endunless -%}
+  {%- unless settings.type_base_font.system? -%}
+    <link rel="preload" as="font" href="{{ settings.type_base_font | font_url }}" type="font/woff2" crossorigin>
+  {%- endunless -%}
+  {%- unless settings.type_heading_font.system? -%}
+    <link rel="preload" as="font" href="{{ settings.type_heading_font | font_url }}" type="font/woff2" crossorigin>
+  {%- endunless -%}
+{% endif %}
 
-<link rel="preload" as="image" href="{{ 'loading.svg' | asset_url }}">{%- liquid
+<link rel="preload" as="image" href="{{ 'loading.svg' | asset_url }}">
+{%- liquid
   assign loading_appearance = settings.loading_appearance
   assign image_width = settings.loading_image_width
   assign image = settings.loading_image

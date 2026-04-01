@@ -12,6 +12,7 @@
   assign label_font_weight = settings.label_font_weight
   assign button_font_weight = settings.button_font_weight
   assign highlight_font = settings.type_highlight_font
+  assign use_custom_font = settings.enable_custom_font
 
   assign base_font_light = base_font | font_modify: 'weight', 'lighter'
   assign base_font_medium = base_font | font_modify: 'weight', 'bolder'
@@ -882,7 +883,11 @@
       --COLOR-BLACK-ALPHA-60: {{ color_black_alpha_60 }};
 
       {%- comment -%} Typography {%- endcomment -%}
-      --FONT-STACK-BODY: {{ base_font.family }}, {{ base_font.fallback_families }};
+      --FONT-STACK-BODY:  {% if use_custom_font %}
+    {{ settings.custom_font_family }}
+  {% else %}
+    {{ base_font.family }}, {{ base_font.fallback_families }}
+  {% endif %};
       --FONT-STYLE-BODY: {{ base_font.style }};
       --FONT-STYLE-BODY-ITALIC: {{ base_font_italic.style | default: 'italic' }};
       --FONT-ADJUST-BODY: {{ settings.text_size | divided_by: 100.0 }};
@@ -892,7 +897,12 @@
       --FONT-WEIGHT-BODY-MEDIUM: {{ base_font_medium.weight | default: 500 }};
       --FONT-WEIGHT-BODY-BOLD: {{ base_font_bold.weight | default: 700 }};
 
-      --FONT-STACK-HEADING: {{ heading_font.family }}, {{ heading_font.fallback_families }};
+      --FONT-STACK-HEADING:  {% if use_custom_font %}
+                                {{ settings.custom_font_family }}
+                            {% else %}
+                                {{ heading_font.family }}, {{ heading_font.fallback_families }};
+                            {% endif %};
+
       --FONT-STYLE-HEADING: {{ heading_font.style }};
       --FONT-STYLE-HEADING-ITALIC: {{ heading_font_italic.style | default: 'italic' }};
       --FONT-ADJUST-HEADING: {{ settings.heading_size | divided_by: 100.0 }};
@@ -902,7 +912,11 @@
       --FONT-WEIGHT-HEADING-MEDIUM: {{ heading_font_medium.weight | default: 500 }};
       --FONT-WEIGHT-HEADING-BOLD: {{ heading_font_bold.weight | default: 600 }};
 
-      --FONT-STACK-NAV: {{ nav_font.family }}, {{ nav_font.fallback_families }};
+      --FONT-STACK-NAV: {% if use_custom_font %}
+                                {{ settings.custom_font_family }}
+                            {% else %}
+                                {{ nav_font.family }}, {{ nav_font.fallback_families }};
+                            {% endif %};
       --FONT-STYLE-NAV: {{ nav_font.style }};
       --FONT-STYLE-NAV-ITALIC: {{ nav_font_italic.style | default: 'italic' }};
       --FONT-ADJUST-NAV: {{ settings.nav_size | divided_by: 100.0 }};
@@ -918,7 +932,12 @@
 
       --FONT-ADJUST-BADGES: {{ settings.product_badges_size | divided_by: 100.0 }};
 
-      --FONT-STACK-BUTTON: {{ button_font.family }}, {{ button_font.fallback_families }};
+      --FONT-STACK-BUTTON:  {% if use_custom_font %}
+                                {{ settings.custom_font_family }}
+                            {% else %}
+                                {{ button_font.family }}, {{ button_font.fallback_families }};
+                            {% endif %};
+
       --FONT-STYLE-BUTTON: {{ button_font.style }};
       --FONT-STYLE-BUTTON-ITALIC: {{ button_font_italic.style | default: 'italic' }};
       --FONT-ADJUST-SMALL-BUTTON: {{ settings.small_button_size | divided_by: 100.0 }};
@@ -929,18 +948,30 @@
       --FONT-WEIGHT-BUTTON-MEDIUM: {{ button_font_medium.weight | default: 500 }};
       --FONT-WEIGHT-BUTTON-BOLD: {{ button_font_bold.weight | default: 600 }};
 
-      --FONT-STACK-SUBHEADING: {{ subheading_font.family }}, {{ subheading_font.fallback_families }};
+      --FONT-STACK-SUBHEADING:  {% if use_custom_font %}
+                                {{ settings.custom_font_family }}
+                            {% else %}
+                                {{ subheading_font.family }}, {{ subheading_font.fallback_families }};
+                            {% endif %};
       --FONT-STYLE-SUBHEADING: {{ subheading_font.style }};
       --FONT-ADJUST-SUBHEADING: {{ settings.subheading_size | divided_by: 100.0 }};
 
       --FONT-WEIGHT-SUBHEADING: {{ subheading_font.weight | default: 400 }};
       --FONT-WEIGHT-SUBHEADING-BOLD: {{ subheading_font_bold.weight | default: 600 }};
 
-      --FONT-STACK-LABEL: {{ label_font.family }}, {{ label_font.fallback_families }};
+      --FONT-STACK-LABEL: {% if use_custom_font %}
+                                {{ settings.custom_font_family }}
+                            {% else %}
+                                {{ label_font.family }}, {{ label_font.fallback_families }};
+                            {% endif %};
       --FONT-STYLE-LABEL: {{ label_font.style }};
       --FONT-ADJUST-LABEL: {{ settings.label_size | divided_by: 100.0 }};
 
-      --FONT-STACK-HIGHLIGHT: {{ highlight_font.family }}, {{ highlight_font.fallback_families }};
+      --FONT-STACK-HIGHLIGHT:  {% if use_custom_font %}
+                                {{ settings.custom_font_family }}
+                             {% else %}
+                               {{ highlight_font.family }}, {{ highlight_font.fallback_families }};
+                             {% endif %};
       --FONT-STYLE-HIGHLIGHT: {{ highlight_font.style }};
       --FONT-WEIGHT-HIGHLIGHT: {{ highlight_font.weight | default: 400 }};
 
